@@ -1,0 +1,64 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  color: black;
+}
+
+.nav{
+  width: 90%;
+  height: 17vh;
+  background-color: rgb(17, 33, 54);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+.nav_1 img{
+width: 100%;
+padding-left: 4%;
+}
+
+.nav_2{
+  display: flex;
+  gap: 6%;
+  width: 65%;
+
+}
+
+.nav_2 ul  {
+
+  width: 90%;
+ display: flex;
+ list-style: none;
+ align-items: center ;
+ justify-content: space-around;
+ gap: 8%;
+
+}
+
+.nav_2 li {
+  text-decoration: none;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+}
+.nav_2  button{
+  width:110px;
+  height: 8vh;
+  border-radius: 10px;
+  border: none;
+  font-size: medium;
+  color: white;
+}
+.nav_2 img{
+  padding-top: 1%;
+  width: 30px;
+  height: 30px;
+}
+
+.button1{
+  background-color: rgb(18, 95, 196);
+}
+.button2{
+  background-color: rgb(67, 199, 44);
+}

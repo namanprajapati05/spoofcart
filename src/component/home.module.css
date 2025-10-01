@@ -1,0 +1,346 @@
+.image img {
+  position: absolute;
+  width: 100%;
+  position: fixed;
+  z-index: -1;
+  top: 0px;
+}
+.main1 {
+  background-color: rgba(17, 33, 54, 0.721);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+}
+.main1a {
+  width: 50%;
+}
+.main1a img {
+  height: 100vh;
+  width: 50%;
+  position: relative;
+  left: 10%;
+  bottom: 10vh;
+}
+.main1b {
+  width: 50%;
+  font-family: "Times New Roman", Times, serif;
+}
+.main1b h1 {
+  font-size: 60px;
+  margin-bottom: 4vh;
+  color: white;
+}
+.main1b p {
+  font-size: 30px;
+  margin-bottom: 6vh;
+  color: white;
+  line-height: 1.5;
+}
+.main1b button {
+  width: 80%;
+  height: 12vh;
+  font-size: large;
+  background-color: rgb(67, 199, 44);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 4vh;
+}
+.line {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6vh;
+}
+.line1 {
+  width: 35%;
+  border-bottom: 2px solid white;
+  margin-right: 3%;
+}
+.line2 {
+  width: 35%;
+  border-bottom: 2px solid white;
+  margin-left: 3%;
+}
+.line span {
+  color: white;
+}
+.store {
+  display: flex;
+  align-items: center;
+  margin-bottom: 3vh;
+}
+.store img {
+  width: 40%;
+  height: 10vh;
+  margin-right: 2%;
+}
+
+.main1b span {
+  font-size: larger;
+  color: white;
+}
+
+.main2 {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  padding-left: 3%;
+  padding-right: 3%;
+}
+.main2a {
+  width: 55%;
+  font-family: "Times New Roman", Times, serif;
+}
+.main2a h1 {
+  font-size: 45px;
+  margin-bottom: 4vh;
+}
+.main2a p {
+  font-size: 20px;
+  margin-bottom: 4vh;
+}
+.main2a button {
+  width: 35%;
+  height: 10vh;
+  background-color: rgb(18, 95, 196);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: larger;
+}
+.main2b {
+  width: 55%;
+}
+.main2b img {
+  width: 100%;
+}
+
+.main3 {
+  height: 50vh;
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+  background-color: rgb(242, 247, 252);
+  padding-left: 3%;
+  padding-right: 3%;
+  display: flex;
+  align-items: center;
+  gap: 3%;
+}
+.main3a {
+  width: 40%;
+}
+.main3b {
+  width: 50%;
+}
+.main3b h1 {
+  font-size: 45px;
+  margin-bottom: 3vh;
+}
+.main3b p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.main4 {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  padding-left: 3%;
+  padding-right: 3%;
+}
+.main4a {
+  width: 55%;
+  font-family: "Times New Roman", Times, serif;
+}
+.main4a h1 {
+  font-size: 45px;
+  margin-bottom: 4vh;
+}
+.main4a p {
+  font-size: 20px;
+  margin-bottom: 4vh;
+  line-height: 1.2;
+}
+
+.main4b {
+  width: 55%;
+}
+.main4b img {
+  width: 40%;
+  position: relative;
+  left: 25%;
+}
+
+.main5 {
+  height: 70vh;
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+  background-color: rgb(18, 95, 196);
+  padding-left: 6%;
+  padding-right: 3%;
+  display: flex;
+  align-items: center;
+  gap: 3%;
+}
+.main5a {
+  width: 40%;
+}
+.main5b {
+  width: 50%;
+}
+.main5b h1 {
+  font-size: 45px;
+  margin-bottom: 3vh;
+  color: white;
+}
+.main5b p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: white;
+}
+
+.main6 {
+  background-color: rgb(242, 247, 252);
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 10vh;
+  font-family: "Times New Roman", Times, serif;
+}
+.main6a {
+  width: 55%;
+  font-family: "Times New Roman", Times, serif;
+}
+.main6a h1 {
+  font-size: 45px;
+  margin-bottom: 4vh;
+}
+.main6a p {
+  font-size: 20px;
+  margin-bottom: 4vh;
+  line-height: 1.3;
+}
+.main6a button {
+  margin-top: 3vh;
+  width: 40%;
+  height: 12vh;
+  background-color: rgb(18, 95, 196);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: larger;
+}
+.main6b {
+  width: 55%;
+}
+.main6b img {
+  width: 43%;
+  position: relative;
+  left: 25%;
+}
+
+.main7 {
+  background-color: rgba(64, 74, 92, 0.774);
+  height: 80vh;
+  padding-top: 20vh;
+  width: 100%;
+}
+.main7 h1 {
+  font-size: 60px;
+  margin-bottom: 1vh;
+  color: white;
+}
+.main7 p {
+  font-size: 30px;
+  line-height: 1.3;
+  margin-top: 3vh;
+  color: white;
+}
+.main7 button {
+  width: 30%;
+  height: 10vh;
+  margin-top: 6vh;
+  color: white;
+  background-color: rgb(67, 199, 44);
+  border: none;
+  font-size: larger;
+  border-radius: 10px;
+}
+
+.main8 {
+  padding-top: 10vh;
+  height: 75vh;
+  background-color: rgb(213, 220, 232);
+}
+.main8 img {
+  margin-bottom: 3vh;
+}
+.main8 h1 {
+  margin-bottom: 3vh;
+  font-size: 50px;
+}
+.main8 p {
+  margin-bottom: 6vh;
+  font-size: 20px;
+}
+.store1 {
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+}
+.style1 img {
+  margin-right: 5%;
+}
+
+.last {
+  width: 94%;
+  min-height: 60vh;
+  padding-top: 10vh;
+  padding-right: 3%;
+  padding-left: 3%;
+  display: flex;
+  justify-content: space-around;
+  background-color: rgb(242, 247, 252);
+}
+.last h3 {
+  color: grey;
+  margin-top: 15px;
+  margin-bottom: 6vh;
+}
+.last p {
+  color: grey;
+  margin-top: 4vh;
+  font-size: large;
+}
+.last_logo1 h5 {
+  color: gray;
+  font-size: 15px;
+  margin-top: 5px;
+}
+.social_media {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10px;
+}
+.facebook img {
+  width: 7px;
+  height: 30px;
+}
+.x img {
+  width: 7px;
+  height: 30px;
+}
+.insta img {
+  width: 3px;
+  height: 30px;
+}
+.last_logo1 img {
+  width: 60px;
+}
